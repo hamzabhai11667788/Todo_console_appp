@@ -1,0 +1,20 @@
+[build-system]
+requires = ["python>=3.13"]
+build-backend = "uv"
+
+[project]
+name = "evolution-of-todo"
+version = "0.1.0"
+description = "A simple in-memory Python console todo application"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+todo-app = "src.todo_app.main:main"
+
+[tool.uv]
+package = false
+
+[tool.pyright]
+pythonVersion = "3.13"
+typeCheckingMode = "basic"
